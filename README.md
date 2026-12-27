@@ -5,9 +5,9 @@
     <img src="https://komarev.com/ghpvc/?username=zlendy&label=Profile%20views&color=0e75b6&style=flat" alt="zlendy" />
 </p>
 
-- 🛠️ I’m currently working on [runic-wormhole](https://github.com/Zlendy/runic-wormhole)
+- 🛠️ I’m currently working on projects in private repositories
 
-- 🌱 I’m currently learning [Tauri](https://v2.tauri.app)
+- 🌱 I’m currently learning 3D Modeling and Unity
 
 - 📝 I sometimes write tech articles on [my blog](https://zlendy.com/blog)
 
